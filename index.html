@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ishita | Data Science Portfolio</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --text-gray: #64748b;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        header {
+            background: white;
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Projects Section */
+        .container {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2rem;
+            color: var(--dark);
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+            border: 1px solid #e2e8f0;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background: var(--dark);
+            color: white;
+            padding: 1.5rem;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+
+        .card-text {
+            color: var(--text-gray);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        /* Skills Section */
+        .skills-section {
+            background: white;
+            padding: 4rem 5%;
+        }
+
+        .skill-category {
+            margin-bottom: 2rem;
+        }
+
+        .skill-category h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        footer a {
+            color: white;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>Ishita.</h1>
+        <div>
+            <a href="https://github.com/ishita1618" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/ishita-thardak" target="_blank">LinkedIn</a>
+            <a href="mailto:ishita3018@gmail.com">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header>
+        <h1>Hi, I'm Ishita</h1>
+        <p>Data Science Practitioner & Machine Learning Enthusiast.<br>Bridging the gap between raw data and actionable insights using Python, PySpark, and SQL.</p>
+        <a href="https://github.com/ishita1618" class="btn">View My Code</a>
+    </header>
+
+    <!-- Projects Section -->
+    <section class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-grid">
+
+            <!-- Project 1: Retail Sales (Top Priority for TensorGo) -->
+            <div class="project-card">
+                <div class="card-header">
+                    <h3 class="card-title">Retail Sales Prediction</h3>
+                    <span style="font-size: 0.85rem; opacity: 0.8;">Big Data & Predictive Analytics</span>
+                </div>
+                <div class="card-body">
+                    <span class="tag">Python</span>
+                    <span class="tag">PySpark</span>
+                    <span class="tag">Linear Regression</span>
+                    <p class="card-text">
+                        Predicted monthly retail sales using <strong>PySpark</strong> distributed processing. 
+                        Achieved ~1836 MAE by leveraging large-scale data processing, significantly improving training speed over traditional methods.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project 2: Netflix Dashboard -->
+            <div class="project-card">
+                <div class="card-header">
+                    <h3 class="card-title">Netflix Insights Dashboard</h3>
+                    <span style="font-size: 0.85rem; opacity: 0.8;">Data Visualization</span>
+                </div>
+                <div class="card-body">
+                    <span class="tag">Tableau</span>
+                    <span class="tag">Excel</span>
+                    <span class="tag">Data Storytelling</span>
+                    <p class="card-text">
+                        Built an interactive dashboard to visualize content trends by genre, rating, and release year. 
+                        Uncovered key viewer patterns to optimize content planning strategies.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project 3: Travel App UI/UX -->
+            <div class="project-card">
+                <div class="card-header">
+                    <h3 class="card-title">Travel App Design</h3>
+                    <span style="font-size: 0.85rem; opacity: 0.8;">UI/UX & Product Design</span>
+                </div>
+                <div class="card-body">
+                    <span class="tag">Figma</span>
+                    <span class="tag">Wireframing</span>
+                    <span class="tag">Prototyping</span>
+                    <p class="card-text">
+                        Designed a high-fidelity prototype with intuitive booking flows. 
+                        Demonstrates ability to understand user needs and product structure—essential for building user-centric AI tools.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section">
+        <div class="container" style="padding-top:0;">
+            <h2 class="section-title">Technical Skills</h2>
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
+                <div class="skill-category">
+                    <h3>Languages & Core</h3>
+                    <p>Python (Advanced), R, SQL, C++<br>Data Structures & Algorithms</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Big Data & ML</h3>
+                    <p>PySpark, Kafka, Apache Spark<br>Regression, Classification</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Design</h3>
+                    <p>Tableau, Power BI, Excel<br>Figma, GitHub, PostgreSQL</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Portfolio of Ishita | Built for TensorGo Technologies</p>
+        <p style="font-size: 0.9rem; margin-top: 10px;">ishita3018@gmail.com | +91-9306461091</p>
+    </footer>
+
+</body>
+</html>
